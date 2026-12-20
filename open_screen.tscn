@@ -1,0 +1,246 @@
+[gd_scene format=3 uid="uid://c1jpdp0fhgid4"]
+
+[ext_resource type="Script" uid="uid://b8o4n2gy4jr7b" path="res://conveyor_one_belt.gd" id="1_addbd"]
+[ext_resource type="Texture2D" uid="uid://c0lbemixqmhbf" path="res://assets/ddayskip-heading.png" id="1_hnsm7"]
+[ext_resource type="FontFile" uid="uid://c3q50bekyclo0" path="res://assets/fonts/Minecraft.ttf" id="2_5c033"]
+[ext_resource type="Texture2D" uid="uid://nptwai0g16cl" path="res://assets/sound.png" id="3_hwt6q"]
+[ext_resource type="Script" uid="uid://btoyy4468kf5w" path="res://sound_toggle_button.gd" id="4_ty48b"]
+[ext_resource type="Texture2D" uid="uid://u5s6hs2110ea" path="res://assets/pixel/shang.webp" id="5_miphd"]
+[ext_resource type="Texture2D" uid="uid://begbamt2ydutl" path="res://assets/pixel/pixelated-image (4).webp" id="5_oxjyw"]
+[ext_resource type="Texture2D" uid="uid://brlbsdoorymx3" path="res://assets/pixel/thor.webp" id="6_7ivk3"]
+[ext_resource type="Texture2D" uid="uid://dt2uwur76mt61" path="res://assets/pixel/pixelated-image (5).webp" id="6_addbd"]
+[ext_resource type="Texture2D" uid="uid://q82aur0v6eef" path="res://assets/pixel/pixelated-image (6).webp" id="7_ak4x5"]
+[ext_resource type="Texture2D" uid="uid://hs7i5ngnkiaj" path="res://assets/pixel/pixelated-image (3).webp" id="7_rq4mk"]
+[ext_resource type="Texture2D" uid="uid://176fy2lq2nia" path="res://assets/pixel/pixelated-image (7).webp" id="8_1q3sw"]
+
+[sub_resource type="Gradient" id="Gradient_5c033"]
+colors = PackedColorArray(0.00219531, 0.019065024, 0.026350804, 1, 0.07892219, 0.04739426, 0.1810661, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_gb2ve"]
+gradient = SubResource("Gradient_5c033")
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5c033"]
+content_margin_left = 15.0
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gb2ve"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0.25490198, 0.8352941, 0.29411766, 1)
+shadow_color = Color(1, 1, 1, 1)
+shadow_size = 1
+shadow_offset = Vector2(10, 10)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ty48b"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0.14509805, 0.15294118, 0.19607843, 0.5019608)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uy1j3"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0.14509805, 0.15294118, 0.19607843, 0.5647059)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oxjyw"]
+content_margin_left = 20.0
+content_margin_top = 20.0
+content_margin_right = 20.0
+content_margin_bottom = 20.0
+bg_color = Color(0.14509805, 0.15294118, 0.19607843, 1)
+shadow_color = Color(1, 1, 1, 1)
+shadow_size = 1
+shadow_offset = Vector2(10, 10)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5c033"]
+atlas = ExtResource("3_hwt6q")
+region = Rect2(5, 8, 20, 19)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ty48b"]
+atlas = ExtResource("3_hwt6q")
+region = Rect2(5.3661346, 8.441877, 17.970024, 19.532286)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uy1j3"]
+atlas = ExtResource("3_hwt6q")
+region = Rect2(39.38234, 6.1872287, 20.239502, 21.11002)
+
+[node name="OpenScreen" type="CanvasLayer" unique_id=119410794]
+
+[node name="ConveyorOneControl" type="Control" parent="." unique_id=1212232074]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_addbd")
+
+[node name="ImagesConveyorOne" type="HBoxContainer" parent="ConveyorOneControl" unique_id=1658130301]
+z_index = 1
+layout_mode = 0
+offset_left = 30.0
+offset_top = 550.0
+offset_right = 3952.0
+offset_bottom = 1131.0
+rotation = 5.5850534
+scale = Vector2(0.3, 0.3)
+
+[node name="TextureRect" type="TextureRect" parent="ConveyorOneControl/ImagesConveyorOne" unique_id=558935719]
+layout_mode = 2
+texture = ExtResource("5_oxjyw")
+
+[node name="MarginContainer" type="MarginContainer" parent="ConveyorOneControl/ImagesConveyorOne" unique_id=141265423]
+layout_mode = 2
+theme_override_constants/margin_left = 50
+
+[node name="TextureRect2" type="TextureRect" parent="ConveyorOneControl/ImagesConveyorOne" unique_id=1793791840]
+layout_mode = 2
+texture = ExtResource("6_7ivk3")
+
+[node name="MarginContainer2" type="MarginContainer" parent="ConveyorOneControl/ImagesConveyorOne" unique_id=159616798]
+layout_mode = 2
+theme_override_constants/margin_left = 50
+
+[node name="TextureRect3" type="TextureRect" parent="ConveyorOneControl/ImagesConveyorOne" unique_id=1744825139]
+layout_mode = 2
+texture = ExtResource("7_ak4x5")
+
+[node name="MarginContainer3" type="MarginContainer" parent="ConveyorOneControl/ImagesConveyorOne" unique_id=1460740417]
+layout_mode = 2
+theme_override_constants/margin_left = 50
+
+[node name="TextureRect4" type="TextureRect" parent="ConveyorOneControl/ImagesConveyorOne" unique_id=802006530]
+layout_mode = 2
+texture = ExtResource("8_1q3sw")
+
+[node name="ConveyorTwoControl" type="Control" parent="." unique_id=1262260895]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ImageConveyorTwo" type="HBoxContainer" parent="ConveyorTwoControl" unique_id=2094275291]
+z_index = 1
+layout_mode = 0
+offset_left = -67.0
+offset_top = 289.0
+offset_right = 3100.0
+offset_bottom = 870.0
+rotation = 5.5850534
+scale = Vector2(0.3, 0.3)
+
+[node name="TextureRect" type="TextureRect" parent="ConveyorTwoControl/ImageConveyorTwo" unique_id=1139417410]
+layout_mode = 2
+texture = ExtResource("5_miphd")
+
+[node name="MarginContainer" type="MarginContainer" parent="ConveyorTwoControl/ImageConveyorTwo" unique_id=1505706703]
+layout_mode = 2
+theme_override_constants/margin_left = 50
+
+[node name="TextureRect2" type="TextureRect" parent="ConveyorTwoControl/ImageConveyorTwo" unique_id=2112950605]
+layout_mode = 2
+texture = ExtResource("6_addbd")
+
+[node name="MarginContainer2" type="MarginContainer" parent="ConveyorTwoControl/ImageConveyorTwo" unique_id=733682167]
+layout_mode = 2
+theme_override_constants/margin_left = 50
+
+[node name="TextureRect3" type="TextureRect" parent="ConveyorTwoControl/ImageConveyorTwo" unique_id=1371139815]
+layout_mode = 2
+texture = ExtResource("7_rq4mk")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1509532636]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.105882354, 0.1254902, 0.12941177, 1)
+
+[node name="TextureRect" type="TextureRect" parent="ColorRect" unique_id=1195564089]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = SubResource("GradientTexture2D_gb2ve")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=528977652]
+offset_right = 370.0
+offset_bottom = 382.0
+theme_override_constants/margin_left = 10
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 10
+theme_override_constants/margin_bottom = 10
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=156344920]
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="MarginContainer/VBoxContainer" unique_id=1094421808]
+z_index = 2
+custom_maximum_size = Vector2(-1, 150)
+layout_mode = 2
+texture = ExtResource("1_hnsm7")
+
+[node name="Label" type="Label" parent="MarginContainer/VBoxContainer" unique_id=925768144]
+z_index = 2
+layout_mode = 2
+theme_override_constants/line_spacing = 6
+theme_override_fonts/font = ExtResource("2_5c033")
+theme_override_font_sizes/font_size = 23
+theme_override_styles/normal = SubResource("StyleBoxFlat_5c033")
+text = "No spoilers!"
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/VBoxContainer" unique_id=1843502138]
+layout_mode = 2
+theme_override_constants/margin_top = 20
+
+[node name="StartPlayingButon" type="Button" parent="MarginContainer/VBoxContainer" unique_id=675338138]
+z_index = 2
+custom_minimum_size = Vector2(350, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = ExtResource("2_5c033")
+theme_override_font_sizes/font_size = 23
+theme_override_styles/normal = SubResource("StyleBoxFlat_gb2ve")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ty48b")
+theme_override_styles/hover = SubResource("StyleBoxFlat_uy1j3")
+text = "START PLAYING"
+alignment = 0
+
+[node name="MarginContainer2" type="MarginContainer" parent="MarginContainer/VBoxContainer" unique_id=990819430]
+layout_mode = 2
+theme_override_constants/margin_top = 20
+
+[node name="StartPlayingButon2" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1165946804]
+z_index = 1
+custom_minimum_size = Vector2(350, 0)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = ExtResource("2_5c033")
+theme_override_font_sizes/font_size = 23
+theme_override_styles/normal = SubResource("StyleBoxFlat_oxjyw")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_ty48b")
+theme_override_styles/hover = SubResource("StyleBoxFlat_uy1j3")
+text = "About Game"
+alignment = 0
+
+[node name="SoundToggleButton" type="TextureButton" parent="." unique_id=1829258435]
+z_index = 2
+texture_filter = 1
+offset_left = 1041.0
+offset_top = 34.000004
+offset_right = 1065.3334
+offset_bottom = 55.000004
+scale = Vector2(3, 3)
+mouse_default_cursor_shape = 2
+texture_normal = SubResource("AtlasTexture_5c033")
+script = ExtResource("4_ty48b")
+on_texture = SubResource("AtlasTexture_ty48b")
+off_texture = SubResource("AtlasTexture_uy1j3")

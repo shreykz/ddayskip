@@ -13,12 +13,6 @@
 [ext_resource type="Texture2D" uid="uid://hs7i5ngnkiaj" path="res://assets/pixel/pixelated-image (3).webp" id="7_rq4mk"]
 [ext_resource type="Texture2D" uid="uid://176fy2lq2nia" path="res://assets/pixel/pixelated-image (7).webp" id="8_1q3sw"]
 
-[sub_resource type="Gradient" id="Gradient_5c033"]
-colors = PackedColorArray(0.00219531, 0.019065024, 0.026350804, 1, 0.07892219, 0.04739426, 0.1810661, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_gb2ve"]
-gradient = SubResource("Gradient_5c033")
-
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5c033"]
 content_margin_left = 15.0
 bg_color = Color(0.6, 0.6, 0.6, 0)
@@ -153,23 +147,6 @@ theme_override_constants/margin_left = 50
 [node name="TextureRect3" type="TextureRect" parent="ConveyorTwoControl/ImageConveyorTwo" unique_id=1371139815]
 layout_mode = 2
 texture = ExtResource("7_rq4mk")
-
-[node name="ColorRect" type="ColorRect" parent="." unique_id=1509532636]
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-color = Color(0.105882354, 0.1254902, 0.12941177, 1)
-
-[node name="TextureRect" type="TextureRect" parent="ColorRect" unique_id=1195564089]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-texture = SubResource("GradientTexture2D_gb2ve")
 
 [node name="MarginContainer" type="MarginContainer" parent="." unique_id=528977652]
 offset_right = 370.0

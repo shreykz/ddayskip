@@ -6,6 +6,8 @@
 [ext_resource type="Texture2D" uid="uid://mram732fnimm" path="res://assets/characters/captain.png" id="4_iywne"]
 [ext_resource type="Texture2D" uid="uid://c8fyq1vbq7kld" path="res://assets/characters/shangchi.png" id="5_p57ef"]
 [ext_resource type="Texture2D" uid="uid://o14jj8c66dey" path="res://assets/characters/cyclops.png" id="6_p57ef"]
+[ext_resource type="Texture2D" uid="uid://dnmq3mr6gqj68" path="res://assets/characters/thor.png" id="7_u5sy4"]
+[ext_resource type="PackedScene" uid="uid://8wy44e3ybk7p" path="res://scenes/hud.tscn" id="8_gee14"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e2o6t"]
 texture = ExtResource("1_80nbo")
@@ -1578,6 +1580,12 @@ size = Vector2(17, 30)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gg842"]
 size = Vector2(18, 25)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u5sy4"]
+size = Vector2(17, 26)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0nxvx"]
+size = Vector2(20, 28)
+
 [node name="Game" type="Node2D" unique_id=2009609261]
 
 [node name="SkyLayer" type="TileMapLayer" parent="." unique_id=1332243000]
@@ -1596,6 +1604,7 @@ tile_map_data = PackedByteArray("AAAAABcAAAABAA0AAAABABcAAAABAA0AAAACABcAAAABAA0
 tile_set = SubResource("TileSet_mwb40")
 
 [node name="DoomBody2D" type="CharacterBody2D" parent="." unique_id=1979601263]
+unique_name_in_owner = true
 
 [node name="Camera2D" type="Camera2D" parent="DoomBody2D" unique_id=513220353]
 position = Vector2(183, 329)
@@ -1610,7 +1619,8 @@ position = Vector2(128.5, 345)
 shape = SubResource("RectangleShape2D_lbhrr")
 
 [node name="CaptainBody2D" type="CharacterBody2D" parent="." unique_id=1708532563]
-position = Vector2(-261, -23)
+unique_name_in_owner = true
+position = Vector2(-250, -25)
 
 [node name="Sprite2D" type="Sprite2D" parent="CaptainBody2D" unique_id=1363208712]
 texture = ExtResource("4_iywne")
@@ -1621,6 +1631,7 @@ position = Vector2(-8.5, 0)
 shape = SubResource("RectangleShape2D_gb2ve")
 
 [node name="ShangChiBody2D" type="CharacterBody2D" parent="." unique_id=2030297531]
+unique_name_in_owner = true
 position = Vector2(-228, -25)
 
 [node name="Sprite2D" type="Sprite2D" parent="ShangChiBody2D" unique_id=1673742712]
@@ -1631,10 +1642,28 @@ hframes = 4
 position = Vector2(-4, 0.5)
 shape = SubResource("RectangleShape2D_gg842")
 
-[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=1921344781]
+[node name="CyclopsBody2D" type="CharacterBody2D" parent="." unique_id=1921344781]
+unique_name_in_owner = true
+position = Vector2(-199, -25)
 
-[node name="Sprite2D" type="Sprite2D" parent="CharacterBody2D" unique_id=1474965450]
+[node name="Sprite2D" type="Sprite2D" parent="CyclopsBody2D" unique_id=1474965450]
 texture = ExtResource("6_p57ef")
 hframes = 4
 
-[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=1369432130]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CyclopsBody2D" unique_id=1369432130]
+position = Vector2(-5.5, 0)
+shape = SubResource("RectangleShape2D_u5sy4")
+
+[node name="ThorBody2D" type="CharacterBody2D" parent="." unique_id=895136844]
+unique_name_in_owner = true
+position = Vector2(-173, -26)
+
+[node name="Sprite2D" type="Sprite2D" parent="ThorBody2D" unique_id=2023387694]
+texture = ExtResource("7_u5sy4")
+hframes = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ThorBody2D" unique_id=787931165]
+position = Vector2(-8, 1)
+shape = SubResource("RectangleShape2D_0nxvx")
+
+[node name="HUD" parent="." unique_id=1082073111 instance=ExtResource("8_gee14")]

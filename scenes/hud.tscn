@@ -1,3 +1,82 @@
 [gd_scene format=3 uid="uid://8wy44e3ybk7p"]
 
+[ext_resource type="Texture2D" uid="uid://drjqbknxx62kj" path="res://assets/16x16 Heart Health Red.png" id="1_ahhtf"]
+[ext_resource type="Script" uid="uid://djyrg1235k7tw" path="res://scenes/hud.gd" id="1_oo0fn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gb2ve"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7qa5y"]
+atlas = ExtResource("1_ahhtf")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gg842"]
+atlas = ExtResource("1_ahhtf")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gb2ve"]
+atlas = ExtResource("1_ahhtf")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ahhtf"]
+bg_color = Color(1, 1, 1, 1)
+corner_radius_top_left = 10
+corner_radius_top_right = 10
+corner_radius_bottom_right = 10
+corner_radius_bottom_left = 10
+
 [node name="HUD" type="CanvasLayer" unique_id=1082073111]
+script = ExtResource("1_oo0fn")
+
+[node name="Panel" type="Panel" parent="." unique_id=797792891]
+custom_minimum_size = Vector2(162, 60)
+offset_left = 40.0
+offset_top = 29.0
+offset_right = 202.0
+offset_bottom = 89.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_gb2ve")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel" unique_id=827152410]
+custom_minimum_size = Vector2(-1, 60)
+layout_mode = 0
+offset_right = 162.0
+offset_bottom = 60.0
+
+[node name="TextureRect" type="TextureRect" parent="Panel/HBoxContainer" unique_id=6202945]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+texture = SubResource("AtlasTexture_7qa5y")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect2" type="TextureRect" parent="Panel/HBoxContainer" unique_id=1759000739]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+texture = SubResource("AtlasTexture_gg842")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect3" type="TextureRect" parent="Panel/HBoxContainer" unique_id=529564748]
+custom_minimum_size = Vector2(48, 48)
+layout_mode = 2
+texture = SubResource("AtlasTexture_gb2ve")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="Panel2" type="Panel" parent="." unique_id=606342021]
+custom_minimum_size = Vector2(60, 60)
+offset_left = 1041.0
+offset_top = 28.0
+offset_right = 1101.0
+offset_bottom = 88.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ahhtf")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="Panel2" unique_id=1391110459]
+custom_minimum_size = Vector2(60, 60)
+layout_mode = 0
+offset_right = 44.0
+offset_bottom = 46.0

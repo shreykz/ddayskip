@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://q82aur0v6eef" path="res://assets/pixel/pixelated-image (6).webp" id="7_ak4x5"]
 [ext_resource type="Texture2D" uid="uid://hs7i5ngnkiaj" path="res://assets/pixel/pixelated-image (3).webp" id="7_rq4mk"]
 [ext_resource type="Texture2D" uid="uid://176fy2lq2nia" path="res://assets/pixel/pixelated-image (7).webp" id="8_1q3sw"]
+[ext_resource type="Script" uid="uid://bhhny8ikdeu1l" path="res://scenes/start_playing_buton.gd" id="11_fkhe6"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5c033"]
 content_margin_left = 15.0
@@ -190,12 +191,13 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_ty48b")
 theme_override_styles/hover = SubResource("StyleBoxFlat_uy1j3")
 text = "START PLAYING"
 alignment = 0
+script = ExtResource("11_fkhe6")
 
 [node name="MarginContainer2" type="MarginContainer" parent="MarginContainer/VBoxContainer" unique_id=990819430]
 layout_mode = 2
 theme_override_constants/margin_top = 20
 
-[node name="StartPlayingButon2" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1165946804]
+[node name="AboutGameButton" type="Button" parent="MarginContainer/VBoxContainer" unique_id=1165946804]
 z_index = 1
 custom_minimum_size = Vector2(350, 0)
 layout_mode = 2

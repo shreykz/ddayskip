@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cg2qbmfy8gygp"]
+
+[ext_resource type="Texture2D" uid="uid://dnmq3mr6gqj68" path="res://assets/characters/thor.png" id="1_vtk7n"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0nxvx"]
+size = Vector2(20, 28)
+
+[node name="ThorBody2D" type="CharacterBody2D" unique_id=1039691152]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1467389609]
+texture = ExtResource("1_vtk7n")
+hframes = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1261207903]
+position = Vector2(-8, 1)
+shape = SubResource("RectangleShape2D_0nxvx")

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://db6143is6asre"]
+
+[ext_resource type="Texture2D" uid="uid://o14jj8c66dey" path="res://assets/characters/cyclops.png" id="1_mwhdn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_u5sy4"]
+size = Vector2(17, 26)
+
+[node name="CyclopsBody2D" type="CharacterBody2D" unique_id=1492808020]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1772521442]
+texture = ExtResource("1_mwhdn")
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1366520106]
+position = Vector2(-5.5, 0)
+shape = SubResource("RectangleShape2D_u5sy4")

@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://dps4hwyfrasjy"]
+
+[ext_resource type="Texture2D" uid="uid://c8fyq1vbq7kld" path="res://assets/characters/shangchi.png" id="1_dpgln"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gg842"]
+size = Vector2(18, 25)
+
+[node name="ShangChiBody2D" type="CharacterBody2D" unique_id=1064211502]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1709864139]
+texture = ExtResource("1_dpgln")
+hframes = 4
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=870434597]
+position = Vector2(-4, 0.5)
+shape = SubResource("RectangleShape2D_gg842")

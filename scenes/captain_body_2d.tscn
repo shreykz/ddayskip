@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://v28b20ky5c72"]
+
+[ext_resource type="Texture2D" uid="uid://mram732fnimm" path="res://assets/characters/captain.png" id="1_fjq0h"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_gb2ve"]
+size = Vector2(17, 30)
+
+[node name="CaptainBody2D" type="CharacterBody2D" unique_id=1649571280]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1523059658]
+texture = ExtResource("1_fjq0h")
+hframes = 3
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=213619003]
+position = Vector2(-8.5, 0)
+shape = SubResource("RectangleShape2D_gb2ve")

@@ -1765,6 +1765,9 @@ polygon = PackedVector2Array(19, -8, 276, -9, 276, 39, 245, 38, 245, 53, 226, 56
 position = Vector2(-20.5, -228)
 shape = SubResource("RectangleShape2D_gp0hu")
 
+[node name="CollisionPolygon2D8" type="CollisionPolygon2D" parent="StaticBody2D" unique_id=1491333633]
+polygon = PackedVector2Array(422, 391, 677, 391, 677, 421, 423, 422)
+
 [node name="Area2D" type="Area2D" parent="." unique_id=1116978900]
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Area2D" unique_id=895301452]

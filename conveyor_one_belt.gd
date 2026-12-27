@@ -24,3 +24,7 @@ func _process(delta: float) -> void:
 			if i.position.x + i.size.x < 0.0:
 				i.position.x = rightmost
 				rightmost += i.size.x
+
+
+func _on_about_game_button_pressed() -> void:
+	pass # Replace with function body.

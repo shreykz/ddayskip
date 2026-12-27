@@ -3,14 +3,16 @@
 [ext_resource type="Texture2D" uid="uid://mram732fnimm" path="res://assets/characters/captain.png" id="1_fjq0h"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gb2ve"]
-size = Vector2(17, 30)
+size = Vector2(25, 38)
 
 [node name="CaptainBody2D" type="CharacterBody2D" unique_id=1649571280]
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1523059658]
+position = Vector2(-3.8103447, 3.25)
+scale = Vector2(1.2241379, 1.2241379)
 texture = ExtResource("1_fjq0h")
 hframes = 3
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=213619003]
-position = Vector2(-8.5, 0)
+position = Vector2(-12.5, 4)
 shape = SubResource("RectangleShape2D_gb2ve")

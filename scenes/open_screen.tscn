@@ -13,6 +13,7 @@
 [ext_resource type="Texture2D" uid="uid://hs7i5ngnkiaj" path="res://assets/pixel/pixelated-image (3).webp" id="7_rq4mk"]
 [ext_resource type="Texture2D" uid="uid://176fy2lq2nia" path="res://assets/pixel/pixelated-image (7).webp" id="8_1q3sw"]
 [ext_resource type="Script" uid="uid://bhhny8ikdeu1l" path="res://scenes/start_playing_buton.gd" id="11_fkhe6"]
+[ext_resource type="Script" uid="uid://clhoexny5f1s7" path="res://scenes/about_game_button.gd" id="12_cnbcw"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5c033"]
 content_margin_left = 15.0
@@ -209,6 +210,7 @@ theme_override_styles/pressed = SubResource("StyleBoxFlat_ty48b")
 theme_override_styles/hover = SubResource("StyleBoxFlat_uy1j3")
 text = "About Game"
 alignment = 0
+script = ExtResource("12_cnbcw")
 
 [node name="SoundToggleButton" type="TextureButton" parent="." unique_id=1829258435]
 z_index = 2
@@ -223,3 +225,5 @@ texture_normal = SubResource("AtlasTexture_5c033")
 script = ExtResource("4_ty48b")
 on_texture = SubResource("AtlasTexture_ty48b")
 off_texture = SubResource("AtlasTexture_uy1j3")
+
+[connection signal="pressed" from="MarginContainer/VBoxContainer/AboutGameButton" to="ConveyorOneControl" method="_on_about_game_button_pressed"]

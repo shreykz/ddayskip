@@ -2,6 +2,7 @@
 
 [ext_resource type="Texture2D" uid="uid://drjqbknxx62kj" path="res://assets/16x16 Heart Health Red.png" id="1_ahhtf"]
 [ext_resource type="Script" uid="uid://djyrg1235k7tw" path="res://scenes/hud.gd" id="1_oo0fn"]
+[ext_resource type="Texture2D" uid="uid://cyyc4p44wfg28" path="res://assets/exit.svg" id="3_5ysmq"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gb2ve"]
 bg_color = Color(1, 1, 1, 1)
@@ -78,5 +79,13 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_ahhtf")
 [node name="HBoxContainer" type="HBoxContainer" parent="Panel2" unique_id=1391110459]
 custom_minimum_size = Vector2(60, 60)
 layout_mode = 0
-offset_right = 44.0
-offset_bottom = 46.0
+offset_left = 6.0
+offset_right = 66.0
+offset_bottom = 60.0
+
+[node name="TextureButton" type="TextureButton" parent="Panel2/HBoxContainer" unique_id=1308707630]
+custom_minimum_size = Vector2(60, 0)
+layout_mode = 2
+size_flags_vertical = 4
+mouse_default_cursor_shape = 2
+texture_normal = ExtResource("3_5ysmq")

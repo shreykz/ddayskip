@@ -3,15 +3,32 @@ signal hud_toggled(on: bool)
 
 @onready var open_screen = $OpenScreen
 @onready var game = $Game
+@onready var hud = $Game/HUD
 @onready var start_button = $OpenScreen/MarginContainer/VBoxContainer/StartPlayingButon
+@onready var game_instrutions = $GameInstructions
+@onready var about_game_button = $OpenScreen/MarginContainer/VBoxContainer/AboutGameButton
+
+var is_game_instructions_visible : bool = false;
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	game_instrutions.visible = is_game_instructions_visible
 	game.process_mode = Node.PROCESS_MODE_DISABLED
 	start_button.start_game.connect(_on_start_game)
-	pass # Replace with function body
+	about_game_button.open_game_instructions_toggled.connect(_on_about_game_toggled)
+
+func _on_about_game_toggled() -> void:
+	is_game_instructions_visible = !is_game_instructions_visible
+	game_instrutions.visible = is_game_instructions_visible
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("ui_cancel") and is_game_instructions_visible:
+		is_game_instructions_visible = false
+		game_instrutions.hide()
+		get_viewport().set_input_as_handled()
 
 func _on_start_game() -> void:
+	hud.visible = true
 	open_screen.hide()
 	game.process_mode = Node.PROCESS_MODE_INHERIT # Start game  
 

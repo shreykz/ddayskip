@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://db6143is6asre" path="res://scenes/cyclops_body_2d.tscn" id="8_dinhu"]
 [ext_resource type="PackedScene" uid="uid://8wy44e3ybk7p" path="res://scenes/hud.tscn" id="8_gee14"]
 [ext_resource type="PackedScene" uid="uid://cg2qbmfy8gygp" path="res://scenes/thor_body_2d.tscn" id="9_kvuet"]
+[ext_resource type="AudioStream" uid="uid://cbhvn3ixkrrow" path="res://assets/Coins_Single_41.mp3" id="10_trtic"]
 [ext_resource type="Script" uid="uid://c4u1egi3e6ro6" path="res://scenes/ladder_area.gd" id="10_vtaks"]
 [ext_resource type="Texture2D" uid="uid://b8i5yqa7x3p8u" path="res://assets/pixelated-emerald-gemstone-rendered-vibrant-600w-2692815609.png" id="12_dinhu"]
 [ext_resource type="PackedScene" uid="uid://bko78yuiwmux3" path="res://scenes/coin.tscn" id="13_kvuet"]
@@ -1649,6 +1650,9 @@ hframes = 4
 position = Vector2(128.5, 345)
 shape = SubResource("RectangleShape2D_lbhrr")
 
+[node name="CoinSFX" type="AudioStreamPlayer" parent="DoomBody2D" unique_id=1846022487]
+stream = ExtResource("10_trtic")
+
 [node name="CaptainBody2D" parent="." unique_id=1649571280 instance=ExtResource("6_kvpfn")]
 unique_name_in_owner = true
 position = Vector2(-250, -25)
@@ -1838,6 +1842,273 @@ position = Vector2(200, 350)
 
 [node name="Coin2" parent="HBoxContainer" unique_id=505533660 instance=ExtResource("13_kvuet")]
 position = Vector2(230, 350)
+
+[node name="Coin3" parent="HBoxContainer" unique_id=1775564160 instance=ExtResource("13_kvuet")]
+position = Vector2(260, 350)
+
+[node name="Coin4" parent="HBoxContainer" unique_id=830538156 instance=ExtResource("13_kvuet")]
+position = Vector2(336, 350)
+
+[node name="Coin5" parent="HBoxContainer" unique_id=886456659 instance=ExtResource("13_kvuet")]
+position = Vector2(416, 350)
+
+[node name="Coin6" parent="HBoxContainer" unique_id=303936130 instance=ExtResource("13_kvuet")]
+position = Vector2(495, 350)
+
+[node name="Coin7" parent="HBoxContainer" unique_id=1935484747 instance=ExtResource("13_kvuet")]
+position = Vector2(1904, 588)
+
+[node name="Coin8" parent="HBoxContainer" unique_id=1882116071 instance=ExtResource("13_kvuet")]
+position = Vector2(1904, 524)
+
+[node name="Coin9" parent="HBoxContainer" unique_id=1144342444 instance=ExtResource("13_kvuet")]
+position = Vector2(61, 621)
+
+[node name="Coin10" parent="HBoxContainer" unique_id=2015152606 instance=ExtResource("13_kvuet")]
+position = Vector2(87, 621)
+
+[node name="Coin11" parent="HBoxContainer" unique_id=1900892827 instance=ExtResource("13_kvuet")]
+position = Vector2(113, 621)
+
+[node name="Coin12" parent="HBoxContainer" unique_id=1595594082 instance=ExtResource("13_kvuet")]
+position = Vector2(139, 621)
+
+[node name="Coin13" parent="HBoxContainer" unique_id=1257010345 instance=ExtResource("13_kvuet")]
+position = Vector2(165, 621)
+
+[node name="Coin14" parent="HBoxContainer" unique_id=1613438166 instance=ExtResource("13_kvuet")]
+position = Vector2(191, 621)
+
+[node name="Coin15" parent="HBoxContainer" unique_id=907377107 instance=ExtResource("13_kvuet")]
+position = Vector2(217, 621)
+
+[node name="Coin16" parent="HBoxContainer" unique_id=1958932828 instance=ExtResource("13_kvuet")]
+position = Vector2(243, 621)
+
+[node name="Coin17" parent="HBoxContainer" unique_id=1774659190 instance=ExtResource("13_kvuet")]
+position = Vector2(269, 621)
+
+[node name="Coin18" parent="HBoxContainer" unique_id=393601682 instance=ExtResource("13_kvuet")]
+position = Vector2(295, 621)
+
+[node name="Coin19" parent="HBoxContainer" unique_id=985027164 instance=ExtResource("13_kvuet")]
+position = Vector2(321, 621)
+
+[node name="Coin20" parent="HBoxContainer" unique_id=1177196663 instance=ExtResource("13_kvuet")]
+position = Vector2(347, 621)
+
+[node name="Coin21" parent="HBoxContainer" unique_id=573685804 instance=ExtResource("13_kvuet")]
+position = Vector2(373, 621)
+
+[node name="Coin22" parent="HBoxContainer" unique_id=1528338850 instance=ExtResource("13_kvuet")]
+position = Vector2(399, 621)
+
+[node name="Coin23" parent="HBoxContainer" unique_id=529382545 instance=ExtResource("13_kvuet")]
+position = Vector2(652, 284)
+
+[node name="Coin24" parent="HBoxContainer" unique_id=602069830 instance=ExtResource("13_kvuet")]
+position = Vector2(576, 350)
+
+[node name="Coin25" parent="HBoxContainer" unique_id=1116628628 instance=ExtResource("13_kvuet")]
+position = Vector2(706, 284)
+
+[node name="Coin26" parent="HBoxContainer" unique_id=1685815810 instance=ExtResource("13_kvuet")]
+position = Vector2(871, 252)
+
+[node name="Coin27" parent="HBoxContainer" unique_id=1311646071 instance=ExtResource("13_kvuet")]
+position = Vector2(987, 252)
+
+[node name="Coin28" parent="HBoxContainer" unique_id=941652251 instance=ExtResource("13_kvuet")]
+position = Vector2(847, 329)
+
+[node name="Coin29" parent="HBoxContainer" unique_id=1051873957 instance=ExtResource("13_kvuet")]
+position = Vector2(896, 413)
+
+[node name="Coin30" parent="HBoxContainer" unique_id=385693379 instance=ExtResource("13_kvuet")]
+position = Vector2(735, 364)
+
+[node name="Coin31" parent="HBoxContainer" unique_id=766425711 instance=ExtResource("13_kvuet")]
+position = Vector2(680, 476)
+
+[node name="Coin32" parent="HBoxContainer" unique_id=2039540583 instance=ExtResource("13_kvuet")]
+position = Vector2(726, 524)
+
+[node name="Coin33" parent="HBoxContainer" unique_id=388371383 instance=ExtResource("13_kvuet")]
+position = Vector2(702, 621)
+
+[node name="Coin34" parent="HBoxContainer" unique_id=719629995 instance=ExtResource("13_kvuet")]
+position = Vector2(749, 650)
+
+[node name="Coin35" parent="HBoxContainer" unique_id=1968674864 instance=ExtResource("13_kvuet")]
+position = Vector2(798, 699)
+
+[node name="Coin36" parent="HBoxContainer" unique_id=1321285141 instance=ExtResource("13_kvuet")]
+position = Vector2(855, 716)
+
+[node name="Coin37" parent="HBoxContainer" unique_id=335372245 instance=ExtResource("13_kvuet")]
+position = Vector2(910, 699)
+
+[node name="Coin38" parent="HBoxContainer" unique_id=37445091 instance=ExtResource("13_kvuet")]
+position = Vector2(969, 684)
+
+[node name="Coin39" parent="HBoxContainer" unique_id=1943768151 instance=ExtResource("13_kvuet")]
+position = Vector2(1016, 667)
+
+[node name="Coin40" parent="HBoxContainer" unique_id=357427960 instance=ExtResource("13_kvuet")]
+position = Vector2(1051, 621)
+
+[node name="Coin41" parent="HBoxContainer" unique_id=1842973702 instance=ExtResource("13_kvuet")]
+position = Vector2(854, 635)
+
+[node name="Coin42" parent="HBoxContainer" unique_id=926681692 instance=ExtResource("13_kvuet")]
+position = Vector2(776, 571)
+
+[node name="Coin43" parent="HBoxContainer" unique_id=1201590743 instance=ExtResource("13_kvuet")]
+position = Vector2(1077, 621)
+
+[node name="Coin44" parent="HBoxContainer" unique_id=908345001 instance=ExtResource("13_kvuet")]
+position = Vector2(1103, 621)
+
+[node name="Coin45" parent="HBoxContainer" unique_id=908345002 instance=ExtResource("13_kvuet")]
+position = Vector2(1129, 621)
+
+[node name="Coin46" parent="HBoxContainer" unique_id=908345003 instance=ExtResource("13_kvuet")]
+position = Vector2(1155, 621)
+
+[node name="Coin47" parent="HBoxContainer" unique_id=908345004 instance=ExtResource("13_kvuet")]
+position = Vector2(1181, 621)
+
+[node name="Coin48" parent="HBoxContainer" unique_id=908345005 instance=ExtResource("13_kvuet")]
+position = Vector2(1207, 621)
+
+[node name="Coin49" parent="HBoxContainer" unique_id=908345006 instance=ExtResource("13_kvuet")]
+position = Vector2(1233, 621)
+
+[node name="Coin50" parent="HBoxContainer" unique_id=908345007 instance=ExtResource("13_kvuet")]
+position = Vector2(1259, 621)
+
+[node name="Coin51" parent="HBoxContainer" unique_id=908345008 instance=ExtResource("13_kvuet")]
+position = Vector2(1285, 621)
+
+[node name="Coin52" parent="HBoxContainer" unique_id=908345009 instance=ExtResource("13_kvuet")]
+position = Vector2(1311, 621)
+
+[node name="Coin53" parent="HBoxContainer" unique_id=908345010 instance=ExtResource("13_kvuet")]
+position = Vector2(1337, 621)
+
+[node name="Coin54" parent="HBoxContainer" unique_id=908345011 instance=ExtResource("13_kvuet")]
+position = Vector2(1363, 621)
+
+[node name="Coin55" parent="HBoxContainer" unique_id=908345012 instance=ExtResource("13_kvuet")]
+position = Vector2(1389, 621)
+
+[node name="Coin56" parent="HBoxContainer" unique_id=908345013 instance=ExtResource("13_kvuet")]
+position = Vector2(1415, 621)
+
+[node name="Coin57" parent="HBoxContainer" unique_id=908345014 instance=ExtResource("13_kvuet")]
+position = Vector2(1441, 621)
+
+[node name="Coin58" parent="HBoxContainer" unique_id=908345015 instance=ExtResource("13_kvuet")]
+position = Vector2(1467, 621)
+
+[node name="Coin59" parent="HBoxContainer" unique_id=908345016 instance=ExtResource("13_kvuet")]
+position = Vector2(1493, 621)
+
+[node name="Coin60" parent="HBoxContainer" unique_id=908345017 instance=ExtResource("13_kvuet")]
+position = Vector2(1519, 621)
+
+[node name="Coin61" parent="HBoxContainer" unique_id=908345018 instance=ExtResource("13_kvuet")]
+position = Vector2(1545, 621)
+
+[node name="Coin62" parent="HBoxContainer" unique_id=908345019 instance=ExtResource("13_kvuet")]
+position = Vector2(1571, 621)
+
+[node name="Coin63" parent="HBoxContainer" unique_id=908345020 instance=ExtResource("13_kvuet")]
+position = Vector2(1597, 621)
+
+[node name="Coin64" parent="HBoxContainer" unique_id=908345021 instance=ExtResource("13_kvuet")]
+position = Vector2(1623, 621)
+
+[node name="Coin65" parent="HBoxContainer" unique_id=908345022 instance=ExtResource("13_kvuet")]
+position = Vector2(1649, 621)
+
+[node name="Coin66" parent="HBoxContainer" unique_id=908345023 instance=ExtResource("13_kvuet")]
+position = Vector2(1675, 621)
+
+[node name="Coin67" parent="HBoxContainer" unique_id=908345024 instance=ExtResource("13_kvuet")]
+position = Vector2(1701, 621)
+
+[node name="Coin68" parent="HBoxContainer" unique_id=908345025 instance=ExtResource("13_kvuet")]
+position = Vector2(1727, 621)
+
+[node name="Coin69" parent="HBoxContainer" unique_id=908345026 instance=ExtResource("13_kvuet")]
+position = Vector2(1753, 621)
+
+[node name="Coin70" parent="HBoxContainer" unique_id=908345027 instance=ExtResource("13_kvuet")]
+position = Vector2(1779, 621)
+
+[node name="Coin71" parent="HBoxContainer" unique_id=908345028 instance=ExtResource("13_kvuet")]
+position = Vector2(1805, 621)
+
+[node name="Coin72" parent="HBoxContainer" unique_id=908345029 instance=ExtResource("13_kvuet")]
+position = Vector2(1831, 621)
+
+[node name="Coin73" parent="HBoxContainer" unique_id=908345030 instance=ExtResource("13_kvuet")]
+position = Vector2(1857, 621)
+
+[node name="Coin74" parent="HBoxContainer" unique_id=249620319 instance=ExtResource("13_kvuet")]
+position = Vector2(949, 443)
+
+[node name="Coin75" parent="HBoxContainer" unique_id=280750233 instance=ExtResource("13_kvuet")]
+position = Vector2(1351, 396)
+
+[node name="Coin76" parent="HBoxContainer" unique_id=908345031 instance=ExtResource("13_kvuet")]
+position = Vector2(1391, 396)
+
+[node name="Coin77" parent="HBoxContainer" unique_id=908345032 instance=ExtResource("13_kvuet")]
+position = Vector2(1431, 396)
+
+[node name="Coin78" parent="HBoxContainer" unique_id=908345033 instance=ExtResource("13_kvuet")]
+position = Vector2(1471, 396)
+
+[node name="Coin79" parent="HBoxContainer" unique_id=908345034 instance=ExtResource("13_kvuet")]
+position = Vector2(1511, 396)
+
+[node name="Coin80" parent="HBoxContainer" unique_id=908345035 instance=ExtResource("13_kvuet")]
+position = Vector2(1551, 396)
+
+[node name="Coin81" parent="HBoxContainer" unique_id=908345036 instance=ExtResource("13_kvuet")]
+position = Vector2(1591, 396)
+
+[node name="Coin82" parent="HBoxContainer" unique_id=908345037 instance=ExtResource("13_kvuet")]
+position = Vector2(1631, 396)
+
+[node name="Coin83" parent="HBoxContainer" unique_id=908345038 instance=ExtResource("13_kvuet")]
+position = Vector2(1671, 396)
+
+[node name="Coin84" parent="HBoxContainer" unique_id=1072984697 instance=ExtResource("13_kvuet")]
+position = Vector2(1006, 332)
+
+[node name="Coin85" parent="HBoxContainer" unique_id=788934851 instance=ExtResource("13_kvuet")]
+position = Vector2(1094, 332)
+
+[node name="Coin86" parent="HBoxContainer" unique_id=908345041 instance=ExtResource("13_kvuet")]
+position = Vector2(1134, 332)
+
+[node name="Coin87" parent="HBoxContainer" unique_id=908345042 instance=ExtResource("13_kvuet")]
+position = Vector2(1174, 332)
+
+[node name="Coin88" parent="HBoxContainer" unique_id=1091489135 instance=ExtResource("13_kvuet")]
+position = Vector2(1174, 332)
+
+[node name="Coin89" parent="HBoxContainer" unique_id=863263229 instance=ExtResource("13_kvuet")]
+position = Vector2(1720, 188)
+
+[node name="Coin90" parent="HBoxContainer" unique_id=787996123 instance=ExtResource("13_kvuet")]
+position = Vector2(1760, 188)
+
+[node name="Coin91" parent="HBoxContainer" unique_id=974726075 instance=ExtResource("13_kvuet")]
+position = Vector2(1800, 188)
 
 [connection signal="body_entered" from="LadderArea" to="DoomBody2D" method="_on_ladder_area_body_entered"]
 [connection signal="body_exited" from="LadderArea" to="DoomBody2D" method="_on_ladder_area_body_exited"]

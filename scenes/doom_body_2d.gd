@@ -48,3 +48,6 @@ func _on_ladder_area_body_entered(body: Node2D) -> void:
 func _on_ladder_area_body_exited(body: Node2D) -> void:
 	if body == self:
 		on_ladder = false
+
+func _ready() -> void:
+	add_to_group("player")

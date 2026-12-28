@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://bko78yuiwmux3"]
+
+[ext_resource type="Script" uid="uid://cfph8cuyusa7y" path="res://scenes/coin.gd" id="1_jsmju"]
+[ext_resource type="Texture2D" uid="uid://dgty6olyp4bo0" path="res://assets/gold/goldCoin1.png" id="1_kfxoj"]
+[ext_resource type="Texture2D" uid="uid://b45vhe8j2lgc" path="res://assets/gold/goldCoin2.png" id="2_jsmju"]
+[ext_resource type="Texture2D" uid="uid://bemvn2egjgruh" path="res://assets/gold/goldCoin3.png" id="3_s0mny"]
+[ext_resource type="Texture2D" uid="uid://ctw610r3l0ru6" path="res://assets/gold/goldCoin4.png" id="4_7cc30"]
+[ext_resource type="Texture2D" uid="uid://bpbudcy54ht0b" path="res://assets/gold/goldCoin5.png" id="5_rojmm"]
+[ext_resource type="Texture2D" uid="uid://6bmkalgpqhw2" path="res://assets/gold/goldCoin6.png" id="6_ls27i"]
+[ext_resource type="Texture2D" uid="uid://cjm2gcadduw27" path="res://assets/gold/goldCoin7.png" id="7_ssuvv"]
+[ext_resource type="Texture2D" uid="uid://dbek0dpc3awtm" path="res://assets/gold/goldCoin8.png" id="8_6jg3o"]
+[ext_resource type="Texture2D" uid="uid://dnl4gul4p5eju" path="res://assets/gold/goldCoin9.png" id="9_rsyy1"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gb2ve"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_kfxoj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_jsmju")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_s0mny")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_7cc30")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_rojmm")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_ls27i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_ssuvv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_6jg3o")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_rsyy1")
+}],
+"loop": 1,
+"name": &"spin",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_gg842"]
+radius = 9.055386
+
+[node name="Coin" type="Area2D" unique_id=1400733065]
+script = ExtResource("1_jsmju")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1604161039]
+scale = Vector2(0.87500006, 0.87500006)
+sprite_frames = SubResource("SpriteFrames_gb2ve")
+animation = &"spin"
+autoplay = "spin"
+frame_progress = 0.96925044
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=75871795]
+shape = SubResource("CircleShape2D_gg842")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

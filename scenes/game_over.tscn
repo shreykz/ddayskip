@@ -1,0 +1,119 @@
+[gd_scene format=3 uid="uid://dfu42bvmmjo28"]
+
+[ext_resource type="FontFile" uid="uid://c3q50bekyclo0" path="res://assets/fonts/Minecraft.ttf" id="1_xeevv"]
+[ext_resource type="Texture2D" uid="uid://dgty6olyp4bo0" path="res://assets/gold/goldCoin1.png" id="2_wqhvx"]
+[ext_resource type="Texture2D" uid="uid://c6jwv4584i6t8" path="res://assets/hourglass-frame-preview.png" id="3_tbwuq"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gb2ve"]
+content_margin_left = 10.0
+content_margin_top = 10.0
+content_margin_right = 10.0
+content_margin_bottom = 10.0
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="Gradient" id="Gradient_7m3ot"]
+offsets = PackedFloat32Array(0.005, 1)
+colors = PackedColorArray(0.28269234, 0.3206309, 0.74707294, 1, 0.20520929, 0.1270625, 0.46781284, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_racf3"]
+gradient = SubResource("Gradient_7m3ot")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_tbwuq"]
+texture = SubResource("GradientTexture2D_racf3")
+
+[sub_resource type="Gradient" id="Gradient_0nxvx"]
+colors = PackedColorArray(0.6485083, 0.19705343, 0.23277837, 1, 0.8270235, 0.36346117, 0.22757548, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_gg842"]
+gradient = SubResource("Gradient_0nxvx")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_gb2ve"]
+texture = SubResource("GradientTexture2D_gg842")
+
+[node name="GameOver" type="CanvasLayer" unique_id=2058814876]
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1468130666]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="ColorRect" type="ColorRect" parent="CenterContainer" unique_id=1435165493]
+custom_minimum_size = Vector2(600, 415)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/ColorRect" unique_id=1435548399]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+theme_override_constants/separation = 0
+
+[node name="Label" type="Label" parent="CenterContainer/ColorRect/VBoxContainer" unique_id=285407260]
+custom_minimum_size = Vector2(600, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(5.1608413e-06, 5.160842e-06, 5.1608413e-06, 1)
+theme_override_fonts/font = ExtResource("1_xeevv")
+theme_override_font_sizes/font_size = 27
+theme_override_styles/normal = SubResource("StyleBoxFlat_gb2ve")
+text = "Game Over!"
+
+[node name="HBoxContainer" type="HBoxContainer" parent="CenterContainer/ColorRect/VBoxContainer" unique_id=443115697]
+custom_minimum_size = Vector2(0, 250)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/ColorRect/VBoxContainer/HBoxContainer" unique_id=1071069387]
+z_index = 2
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/ColorRect/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1228105938]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+texture = ExtResource("2_wqhvx")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CenterContainer/ColorRect/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=373049614]
+z_index = 2
+custom_minimum_size = Vector2(100, 40)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.011087579, 0.011087578, 0.01108758, 1)
+theme_override_fonts/normal_font = ExtResource("1_xeevv")
+text = "15 Coins"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="CenterContainer/ColorRect/VBoxContainer/HBoxContainer" unique_id=785468507]
+custom_minimum_size = Vector2(290, 0)
+layout_mode = 2
+
+[node name="TextureRect" type="TextureRect" parent="CenterContainer/ColorRect/VBoxContainer/HBoxContainer/VBoxContainer2" unique_id=1117410333]
+custom_maximum_size = Vector2(250, 200)
+layout_mode = 2
+texture = ExtResource("3_tbwuq")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="CenterContainer/ColorRect/VBoxContainer/HBoxContainer/VBoxContainer2" unique_id=112666200]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_colors/default_color = Color(0.011087579, 0.011087578, 0.01108758, 1)
+theme_override_fonts/normal_font = ExtResource("1_xeevv")
+text = "15 mins"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="CenterContainer/ColorRect/VBoxContainer" unique_id=573810091]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = ExtResource("1_xeevv")
+theme_override_font_sizes/font_size = 23
+theme_override_styles/normal = SubResource("StyleBoxTexture_tbwuq")
+text = "Restart"
+
+[node name="Button2" type="Button" parent="CenterContainer/ColorRect/VBoxContainer" unique_id=2041028152]
+custom_minimum_size = Vector2(0, 60)
+layout_mode = 2
+mouse_default_cursor_shape = 2
+theme_override_fonts/font = ExtResource("1_xeevv")
+theme_override_font_sizes/font_size = 23
+theme_override_styles/normal = SubResource("StyleBoxTexture_gb2ve")
+text = "Quit"

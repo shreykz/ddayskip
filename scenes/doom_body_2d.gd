@@ -1,5 +1,11 @@
 extends CharacterBody2D
 
+signal health_changed(current: int, maximum: int)
+signal died
+
+@export var max_health := 3
+var health := 3
+
 var on_ladder := false
 const SPEED = 300.0
 const JUMP_VELOCITY = -400.0
@@ -48,6 +54,21 @@ func _on_ladder_area_body_entered(body: Node2D) -> void:
 func _on_ladder_area_body_exited(body: Node2D) -> void:
 	if body == self:
 		on_ladder = false
+		
+func take_damage(amount: int = 1) -> void:
+	if health <= 0:
+		return
+	health = max(health - amount, 0)
+	health_changed.emit(health, max_health)
+	
+	if health == 0:
+		died.emit()
+
+func heal(amount: int = 1) -> void:
+	health = min(health + amount, max_health)
+	health_changed.emit(health, max_health)
 
 func _ready() -> void:
 	add_to_group("player")
+	health = max_health
+	health_changed.emit(health, max_health)

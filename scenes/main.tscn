@@ -4,7 +4,6 @@
 [ext_resource type="PackedScene" uid="uid://c66ctpnmu3ojl" path="res://scenes/open_screen.tscn" id="2_0xm2m"]
 [ext_resource type="PackedScene" uid="uid://fs7gtlmei15e" path="res://scenes/game.tscn" id="3_sugp2"]
 [ext_resource type="PackedScene" uid="uid://dtb01ekdhr0ak" path="res://instructions.tscn" id="4_jyhfs"]
-[ext_resource type="PackedScene" uid="uid://dfu42bvmmjo28" path="res://scenes/game_over.tscn" id="5_tbgi4"]
 [ext_resource type="PackedScene" uid="uid://yqveoquaas0f" path="res://scenes/game_win.tscn" id="6_tefeu"]
 
 [node name="Main" type="Node2D" unique_id=1437308686]
@@ -16,7 +15,5 @@ script = ExtResource("1_ig7tw")
 position = Vector2(7, -12)
 
 [node name="GameInstructions" parent="." unique_id=196041611 instance=ExtResource("4_jyhfs")]
-
-[node name="GameOver" parent="." unique_id=2020971694 instance=ExtResource("5_tbgi4")]
 
 [node name="GameWin" parent="." unique_id=500655779 instance=ExtResource("6_tefeu")]

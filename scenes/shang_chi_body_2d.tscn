@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://dps4hwyfrasjy"]
 
+[ext_resource type="Script" uid="uid://brs6sq6omrmr2" path="res://scenes/enemy_controller.gd" id="1_4qprc"]
 [ext_resource type="Texture2D" uid="uid://c8fyq1vbq7kld" path="res://assets/characters/shangchi.png" id="1_dpgln"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_gg842"]
 size = Vector2(28, 36)
 
 [node name="ShangChiBody2D" type="CharacterBody2D" unique_id=1064211502]
+script = ExtResource("1_4qprc")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1709864139]
 position = Vector2(-3.75, 3.75)

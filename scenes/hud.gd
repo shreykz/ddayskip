@@ -20,3 +20,7 @@ func _on_health_changed(current: int, maximum: int) -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:
 	pass
+
+
+func _on_quit_button_pressed() -> void:
+	get_tree().reload_current_scene()

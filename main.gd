@@ -7,6 +7,9 @@ signal hud_toggled(on: bool)
 @onready var start_button = $OpenScreen/MarginContainer/VBoxContainer/StartPlayingButon
 @onready var game_instrutions = $GameInstructions
 @onready var about_game_button = $OpenScreen/MarginContainer/VBoxContainer/AboutGameButton
+@onready var game_win = $GameWin
+@onready var player = $Game/DoomBody2D
+
 
 var is_game_instructions_visible : bool = false;
 
@@ -16,6 +19,12 @@ func _ready() -> void:
 	game.process_mode = Node.PROCESS_MODE_DISABLED
 	start_button.start_game.connect(_on_start_game)
 	about_game_button.open_game_instructions_toggled.connect(_on_about_game_toggled)
+	player.died.connect(_on_player_died)
+	
+func _on_player_died() -> void:
+	game.process_mode = Node.PROCESS_MODE_DISABLED
+	hud.hide()
+	game_win.show_result(false, 0, 0)
 
 func _on_about_game_toggled() -> void:
 	is_game_instructions_visible = !is_game_instructions_visible
@@ -31,6 +40,8 @@ func _on_start_game() -> void:
 	hud.visible = true
 	open_screen.hide()
 	game.process_mode = Node.PROCESS_MODE_INHERIT # Start game  
+
+
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

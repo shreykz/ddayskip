@@ -1653,22 +1653,6 @@ shape = SubResource("RectangleShape2D_lbhrr")
 [node name="CoinSFX" type="AudioStreamPlayer" parent="DoomBody2D" unique_id=1846022487]
 stream = ExtResource("10_trtic")
 
-[node name="CaptainBody2D" parent="." unique_id=1649571280 instance=ExtResource("6_kvpfn")]
-unique_name_in_owner = true
-position = Vector2(-250, -25)
-
-[node name="ShangChiBody2D" parent="." unique_id=1064211502 instance=ExtResource("7_kvpfn")]
-unique_name_in_owner = true
-position = Vector2(-228, -25)
-
-[node name="CyclopsBody2D" parent="." unique_id=1492808020 instance=ExtResource("8_dinhu")]
-unique_name_in_owner = true
-position = Vector2(-199, -25)
-
-[node name="ThorBody2D" parent="." unique_id=1039691152 instance=ExtResource("9_kvuet")]
-unique_name_in_owner = true
-position = Vector2(-173, -26)
-
 [node name="HUD" parent="." unique_id=1082073111 instance=ExtResource("8_gee14")]
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1180369735]

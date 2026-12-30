@@ -10,13 +10,12 @@ func _ready() -> void:
 func spawn_enemy() -> void:
 	$SpawnTimer.stop()
 
-	var available_points = spawn_points.duplicate()
-	available_points.shuffle()
-
-	for scene in enemy_scenes:
-		if scene == null or available_points.is_empty():
+	var spawn_count := mini(enemy_scenes.size(), spawn_points.size())
+	for i in range(spawn_count):
+		var scene := enemy_scenes[i]
+		if scene == null:
 			continue
 
 		var enemy = scene.instantiate()
-		enemy.global_position = available_points.pop_back().global_position
+		enemy.position = spawn_points[i].position
 		add_child(enemy)

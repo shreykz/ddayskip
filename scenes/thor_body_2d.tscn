@@ -1,11 +1,13 @@
 [gd_scene format=3 uid="uid://cg2qbmfy8gygp"]
 
 [ext_resource type="Texture2D" uid="uid://dnmq3mr6gqj68" path="res://assets/characters/thor.png" id="1_vtk7n"]
+[ext_resource type="Script" uid="uid://brs6sq6omrmr2" path="res://scenes/enemy_controller.gd" id="1_xvouq"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_0nxvx"]
 size = Vector2(30, 46)
 
 [node name="ThorBody2D" type="CharacterBody2D" unique_id=1039691152]
+script = ExtResource("1_xvouq")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1467389609]
 position = Vector2(-4.5, 6.25)

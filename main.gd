@@ -24,7 +24,7 @@ func _ready() -> void:
 func _on_player_died() -> void:
 	game.process_mode = Node.PROCESS_MODE_DISABLED
 	hud.hide()
-	game_win.show_result(false, 0, 0)
+	game_win.show_result(false, game.coins_collected, game.get_elapsed_seconds())
 
 func _on_about_game_toggled() -> void:
 	is_game_instructions_visible = !is_game_instructions_visible
@@ -37,6 +37,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 
 func _on_start_game() -> void:
+	game.start_run() #S
 	hud.visible = true
 	open_screen.hide()
 	game.process_mode = Node.PROCESS_MODE_INHERIT # Start game  

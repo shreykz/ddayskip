@@ -12,6 +12,12 @@ func _ready() -> void:
 func show_result(won: bool, coins: int, elapsed_seconds: int) -> void:
 	title_label.text = "You won! :)" if won else "Game Over!"
 	var minutes := int(elapsed_seconds / 60.0)
+	var seconds := str(elapsed_seconds % 60).pad_zeros(2)
+	status_label.text = "You collected %d coins and played for %d:%s." % [
+		coins,
+		minutes,
+		seconds
+	]
 	status_label.text = "You collected %d coins and played for %d minutes." % [ coins, minutes ]
 	show()
 

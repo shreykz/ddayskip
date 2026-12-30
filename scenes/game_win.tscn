@@ -16,19 +16,6 @@ content_margin_top = 20.0
 content_margin_right = 20.0
 content_margin_bottom = 20.0
 
-[sub_resource type="Gradient" id="Gradient_v420q"]
-colors = PackedColorArray(0.07739756, 0.13164356, 0.19056898, 1, 0.18502843, 0.18009406, 0.42372245, 1)
-
-[sub_resource type="GradientTexture2D" id="GradientTexture2D_7ej5r"]
-gradient = SubResource("Gradient_v420q")
-
-[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cnu5t"]
-content_margin_left = 10.0
-content_margin_top = 20.0
-content_margin_right = 10.0
-content_margin_bottom = 20.0
-texture = SubResource("GradientTexture2D_7ej5r")
-
 [sub_resource type="Gradient" id="Gradient_cnu5t"]
 colors = PackedColorArray(0.27724534, 0.087057285, 0.45267385, 1, 0.16867149, 0.007884803, 0.2685616, 1)
 
@@ -73,16 +60,6 @@ theme_override_fonts/font = ExtResource("1_v420q")
 theme_override_font_sizes/font_size = 23
 theme_override_styles/normal = SubResource("StyleBoxFlat_cnu5t")
 text = "You collected 20 coins and played for 20 minutes."
-
-[node name="PlayAgainButton" type="Button" parent="ColorRect/VBoxContainer" unique_id=179892429]
-custom_minimum_size = Vector2(1152, 0)
-custom_maximum_size = Vector2(1152, -1)
-layout_mode = 2
-mouse_default_cursor_shape = 2
-theme_override_fonts/font = ExtResource("1_v420q")
-theme_override_font_sizes/font_size = 27
-theme_override_styles/normal = SubResource("StyleBoxTexture_cnu5t")
-text = "Play Again"
 
 [node name="BackToHomeButton" type="Button" parent="ColorRect/VBoxContainer" unique_id=167620668]
 custom_minimum_size = Vector2(1152, 0)

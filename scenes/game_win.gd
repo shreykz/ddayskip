@@ -18,7 +18,6 @@ func show_result(won: bool, coins: int, elapsed_seconds: int) -> void:
 		minutes,
 		seconds
 	]
-	status_label.text = "You collected %d coins and played for %d minutes." % [ coins, minutes ]
 	show()
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

@@ -20,12 +20,17 @@ func _ready() -> void:
 	start_button.start_game.connect(_on_start_game)
 	about_game_button.open_game_instructions_toggled.connect(_on_about_game_toggled)
 	player.died.connect(_on_player_died)
+	game.game_won.connect(_on_game_won)
 	
 func _on_player_died() -> void:
 	game.process_mode = Node.PROCESS_MODE_DISABLED
 	hud.hide()
 	game_win.show_result(false, game.coins_collected, game.get_elapsed_seconds())
 
+func _on_game_won() -> void:
+	game.process_mode = Node.PROCESS_MODE_DISABLED
+	hud.hide()
+	game_win.show_result(true, game.coins_collected, game.get_elapsed_seconds())
 func _on_about_game_toggled() -> void:
 	is_game_instructions_visible = !is_game_instructions_visible
 	game_instrutions.visible = is_game_instructions_visible

@@ -50,6 +50,6 @@ func _on_doom_gem_body_entered(body: Node2D) -> void:
 		_check_win()
 
 func _check_win() -> void:
-	if not run_won and gem_touched and not (coins_collected >= total_coins):
+	if not run_won and gem_touched and coins_collected >= total_coins:
 		run_won = true
 		game_won.emit()

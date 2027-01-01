@@ -34,10 +34,7 @@ func get_elapsed_seconds() -> int:
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	add_to_group("game")
-	reveal_after_coin_count = maxi(
-		get_tree().get_nodes_in_group("coins").size() - 3,
-		0
-	)
+	#
 	platform_layer_2.hide()
 	
 	total_coins = get_tree().get_nodes_in_group("coins").size()

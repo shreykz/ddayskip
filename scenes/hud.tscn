@@ -3,6 +3,8 @@
 [ext_resource type="Texture2D" uid="uid://drjqbknxx62kj" path="res://assets/16x16 Heart Health Red.png" id="1_ahhtf"]
 [ext_resource type="Script" uid="uid://djyrg1235k7tw" path="res://scenes/hud.gd" id="1_oo0fn"]
 [ext_resource type="Texture2D" uid="uid://cyyc4p44wfg28" path="res://assets/exit.svg" id="3_5ysmq"]
+[ext_resource type="Texture2D" uid="uid://7tqxlj5wn827" path="res://assets/pause.svg" id="4_6fi6k"]
+[ext_resource type="Script" uid="uid://ww7xuvyrry2c" path="res://scenes/pause_button.gd" id="5_uo2fv"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gb2ve"]
 bg_color = Color(1, 1, 1, 1)
@@ -69,11 +71,11 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="Panel2" type="Panel" parent="." unique_id=606342021]
-custom_minimum_size = Vector2(60, 60)
-offset_left = 1041.0
-offset_top = 28.0
-offset_right = 1101.0
-offset_bottom = 88.0
+custom_minimum_size = Vector2(120, 60)
+offset_left = 1010.0
+offset_top = 24.0
+offset_right = 1130.0
+offset_bottom = 84.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_ahhtf")
 
 [node name="HBoxContainer" type="HBoxContainer" parent="Panel2" unique_id=1391110459]
@@ -90,4 +92,15 @@ size_flags_vertical = 4
 mouse_default_cursor_shape = 2
 texture_normal = ExtResource("3_5ysmq")
 
+[node name="PauseButton" type="TextureButton" parent="Panel2/HBoxContainer" unique_id=34437779]
+unique_name_in_owner = true
+modulate = Color(0.20027256, 0.22895274, 0.4415398, 1)
+custom_minimum_size = Vector2(50, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture_normal = ExtResource("4_6fi6k")
+script = ExtResource("5_uo2fv")
+
 [connection signal="pressed" from="Panel2/HBoxContainer/QuitButton" to="." method="_on_quit_button_pressed"]
+[connection signal="pressed" from="Panel2/HBoxContainer/PauseButton" to="." method="_on_pause_button_pressed"]
